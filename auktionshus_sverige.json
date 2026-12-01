@@ -1,4 +1,9 @@
 {
+  "Auktionsbyrån Varberg": {
+    "address": "Birger Svenssons väg 16 E, 432 40 Varberg, Sverige",
+    "lat": 57.121361,
+    "lng": 12.260127
+  },
   "Auktionsfirma Kenneth Svensson i Kalmar": {
     "address": "Storgatan 5, 392 32 Kalmar, Sverige",
     "lat": 56.663444,

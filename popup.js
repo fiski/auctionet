@@ -341,3 +341,22 @@ async function fetchGeolocation() {
     await updateCurrentLocation();
   }
 }
+
+// Firefox låter användaren dra tillbaka webbplatsåtkomst; be om den igen vid behov.
+const auctionetOrigins = { origins: ['https://auctionet.com/*'] };
+
+function checkHostPermission() {
+  if (!chrome.permissions) return;
+  chrome.permissions.contains(auctionetOrigins, (granted) => {
+    document.getElementById('hostPermission').hidden = granted;
+  });
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+  checkHostPermission();
+  document.getElementById('grantPermissionButton').addEventListener('click', () => {
+    chrome.permissions.request(auctionetOrigins, (granted) => {
+      if (granted) document.getElementById('hostPermission').hidden = true;
+    });
+  });
+});

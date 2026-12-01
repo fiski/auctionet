@@ -78,9 +78,26 @@
       margin: 8px 0 0;
       display: none;
     }
+    .host-permission {
+      margin-bottom: 16px;
+      padding: 12px;
+      border: 1px solid #d32f2f;
+      border-radius: 4px;
+      background-color: #fff4f4;
+    }
+    .host-permission p {
+      margin: 0;
+      font-size: 14px;
+      color: #333;
+    }
   </style>
 </head>
 <body>
+  <div id="hostPermission" class="host-permission" hidden>
+    <p>Tillägget behöver åtkomst till auctionet.com för att visa avstånd.</p>
+    <button id="grantPermissionButton">Ge åtkomst</button>
+  </div>
+
   <h3>Inställningar för avstånd</h3>
   <label>Grön max (km): <input type="number" id="greenMax" min="0" value="100"></label>
   <label>Orange max (km): <input type="number" id="orangeMax" min="0" value="250"></label>

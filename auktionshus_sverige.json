@@ -74,6 +74,11 @@
     "lat": 59.337171,
     "lng": 17.955099
   },
+  "Falun Auktionsbyrå": {
+    "address": "Ryckepungsvägen 9, 791 77 Falun, Sverige",
+    "lat": 60.603807,
+    "lng": 15.605488
+  },
   "Formstad Auktioner": {
     "address": "Ulvsundavägen 185E, 168 67 Bromma, Sverige",
     "lat": 59.351806,
@@ -248,6 +253,11 @@
     "address": "Verkstadsgatan 2, 302 60 Halmstad, Sverige",
     "lat": 56.669865,
     "lng": 12.836171
+  },
+  "Uppsala Auktionskammare": {
+    "address": "Säbygatan 4, 753 23 Uppsala, Sverige",
+    "lat": 59.853758,
+    "lng": 17.660358
   },
   "Varbergs Auktionskammare": {
     "address": "Vagnvägen 16B, 432 32 Varberg, Sverige",
